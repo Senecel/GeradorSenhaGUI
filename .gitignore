@@ -1,6 +1,6 @@
-venv/
-__pycache__/
-*.pyc
-dist/
-build/
-*.exe
+echo venv/ > .gitignore
+echo __pycache__/ >> .gitignore
+echo *.pyc >> .gitignore
+echo dist/ >> .gitignore
+echo build/ >> .gitignore
+echo *.exe >> .gitignore
